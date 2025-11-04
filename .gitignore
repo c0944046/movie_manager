@@ -1,0 +1,22 @@
+# Ignore Visual Studio cache and temporary files
+.vs/
+
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# IDE settings (optional)
+.vscode/
+.idea/
+
+# NuGet packages (optional, if you restore them instead of committing)
+packages/
+*.nupkg

@@ -1,0 +1,36 @@
+﻿@model IEnumerable<MoviesManager.Models.Movie>
+@{ ViewData["Title"] = "Movies List"; }
+<h2>Movies List</h2>
+
+<p>
+    <a class="btn btn-warning" asp-action="Create">Add New Movie</a>
+</p>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Director</th>
+            <th>Genre</th>
+            <th>Year</th>
+            <th>Rating</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var movie in Model)
+        {
+<tr>
+    <td>@movie.Title</td>
+    <td>@movie.Director</td>
+    <td>@movie.Genre</td>
+    <td>@movie.Year</td>
+    <td>@movie.Rating</td>
+    <td>
+        <a asp-action="Details" asp-route-id="@movie.Id" class="btn btn-light btn-sm">Details</a>
+        <a asp-action="Edit" asp-route-id="@movie.Id" class="btn btn-secondary btn-sm">Edit</a>
+        <a asp-action="Delete" asp-route-id="@movie.Id" class="btn btn-danger btn-sm">Delete</a>
+    </td>
+</tr>}
+    </tbody>
+</table>
